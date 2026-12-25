@@ -36,6 +36,24 @@ The project focuses on applying machine learning and data analysis techniques to
 - MAPE
 - Explained Variance
 
+
+## Dataset
+815 NHANES breast cancer observations with a recorded age at first diagnosis.
+80:20 train-test split (163 test observations) and 5-fold cross-validation.
+
+## Results
+8 regression models were compared. Lasso Regression performed best.
+
+| Metric (test set) | Lasso |
+| --- | --- |
+| MAE | 7.36 years |
+| RMSE | 10.53 years |
+| R² | 0.39 |
+
+Mean cross-validation R²: 0.48
+
+## Limitations
+Important clinical factors were not included. This is a student comparison of models, not a clinically validated tool.
 ## 📓 Project Notebook
 
 The complete implementation is available in the Jupyter Notebook included in this repository.
